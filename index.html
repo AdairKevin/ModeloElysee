@@ -702,6 +702,19 @@
             {{/regalos.opciones}}
           </div>
           {{/regalos}}
+
+          <!-- PASE (boletos digitales): tarjeta de lugar; solo aparece cuando el link trae ?id=CODIGO -->
+          {{#boletos}}
+          <div class="pase" data-boleto="{{boletos.evento}}" hidden>
+            <svg class="separador info-separator"><use href="#separador" /></svg>
+            <div class="pase-tarjeta" data-revelar>
+              <p class="etiqueta">{{boletos.titulo}}</p>
+              <p class="pase-reservado">{{boletos.reservado}}</p>
+              <p class="pase-nombre" data-boleto-nombre></p>
+              <p class="pase-lugares" data-boleto-lugares></p>
+            </div>
+          </div>
+          {{/boletos}}
         </section>
 
         <!-- 9. CONFIRMACIÓN (RSVP por WhatsApp; el número va en confirmacion.whatsapp) -->
@@ -788,6 +801,7 @@
       {{/musica}}
 
       <script src="./assets/js/main.js"></script>
+      {{#boletos}}<script src="./assets/js/boletos.js"></script>{{/boletos}}
     </template>
 
     <script src="./assets/js/motor.js"></script>

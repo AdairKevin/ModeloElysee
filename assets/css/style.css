@@ -1255,6 +1255,58 @@
   text-align: right;
 }
 
+/* ===== PASE (boletos digitales): tarjeta de lugar, doblada como las de la mesa ===== */
+.pase[hidden],
+.pase:not([data-estado="listo"]) .pase-reservado {
+  display: none;
+}
+
+.pase-tarjeta {
+  position: relative;
+  padding: 92px 34px 44px;
+  background:
+    linear-gradient(180deg, rgba(91, 81, 72, 0.13) 0, transparent 46px) 0 46px / 100% 46px no-repeat,
+    linear-gradient(180deg, #fffdf9, #efe8db) 0 0 / 100% 46px no-repeat,
+    var(--paper-texture),
+    #f9f6f0;
+  box-shadow: var(--sombra-papel), 0 34px 44px -30px rgba(41, 37, 33, 0.5);
+}
+
+/* Filete dorado de la cara que queda al frente */
+.pase-tarjeta::after {
+  content: "";
+  position: absolute;
+  inset: 60px 14px 14px;
+  border: 1px solid var(--oro-viejo);
+  pointer-events: none;
+}
+
+.pase-reservado {
+  margin-top: 18px;
+  font-family: var(--font-title);
+  font-style: italic;
+  font-size: 19px;
+}
+
+.pase-nombre {
+  margin-top: 2px;
+  font-family: var(--font-title);
+  font-weight: 500;
+  font-size: 37px;
+  line-height: 1.12;
+  color: var(--espresso);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.pase-lugares {
+  margin-top: 16px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--espresso);
+}
+
 /* ===== CONFIRMACIÓN ===== */
 .rsvp-tarjeta {
   position: relative;

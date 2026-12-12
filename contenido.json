@@ -150,6 +150,11 @@
       { "nombre": "Lluvia de sobres", "detalle": "El día de la recepción" }
     ]
   },
+  "boletos": {
+    "evento": "DEMO",
+    "titulo": "Su lugar",
+    "reservado": "Reservado para"
+  },
   "confirmacion": {
     "sigla": "R.S.V.P.",
     "titulo": "Confirme su asistencia",
